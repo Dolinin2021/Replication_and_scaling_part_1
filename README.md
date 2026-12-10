@@ -5,7 +5,7 @@
 ## Задание 2
 Скриншот *конфигурации контейнеров*:
 
-<img width="1919" height="1079" alt="изображение" src="https://github.com/user-attachments/assets/c05c0fb5-accc-43f5-9f18-f8546f2605b3" />
+<img width="451" height="768" alt="изображение" src="https://github.com/user-attachments/assets/735e6a37-3304-4c2e-b87e-3a32401da4bd" />
 
 Проверка *статуса репликации* на Master:
 
