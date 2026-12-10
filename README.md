@@ -13,7 +13,11 @@
 
  Проверка *режима работы* серверов:
 
+Master:
  <img width="990" height="101" alt="изображение" src="https://github.com/user-attachments/assets/8db3f3a7-08f8-4aa8-846a-5feb1567dfe2" />
+
+Slave:
+ <img width="991" height="128" alt="изображение" src="https://github.com/user-attachments/assets/07648a7b-6d04-419f-bd62-2f6bc3eff93f" />
 
 Проверка *передачи* данных и *запрета записи* на Slave:
 
