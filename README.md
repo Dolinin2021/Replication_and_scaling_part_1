@@ -6,3 +6,8 @@
 Скриншот конфигурации контейнеров:
 
 <img width="1919" height="1079" alt="изображение" src="https://github.com/user-attachments/assets/c05c0fb5-accc-43f5-9f18-f8546f2605b3" />
+
+Проверка статуса репликации на Master:
+
+<img width="1165" height="89" alt="изображение" src="https://github.com/user-attachments/assets/1eb325cc-458a-48d6-bab6-293f11dcd02a" />
+
